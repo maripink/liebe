@@ -1,0 +1,71 @@
+/* Cores e Fundo */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ffafbd 0%, #ffc3a0 100%);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    overflow: hidden;
+}
+
+.container { z-index: 10; }
+
+.cartao {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    text-align: center;
+    border: 2px solid #ff85a1;
+    max-width: 350px;
+}
+
+.titulo-inicial { color: #d63384; font-size: 1.4rem; }
+
+button {
+    background: #ff4d6d;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover { transform: scale(1.1); background: #ff758f; }
+
+/* Efeito de Esconder/Mostrar */
+.escondido { display: none; opacity: 0; }
+
+.revelado {
+    display: block !important;
+    animation: aparecerSuave 1s forwards;
+}
+
+@keyframes aparecerSuave {
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.texto-amor { color: #c9184a; font-size: 1.8rem; margin: 15px 0; }
+
+.flor-decorativa { font-size: 2.5rem; animation: rodar 3s linear infinite; }
+
+/* Elementos da chuva (Corações/Flores) */
+.elemento-chuva {
+    position: absolute;
+    top: -50px;
+    pointer-events: none;
+    animation: cair linear forwards;
+}
+
+@keyframes cair {
+    to { transform: translateY(110vh) rotate(360deg); }
+}
+
+@keyframes rodar {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
